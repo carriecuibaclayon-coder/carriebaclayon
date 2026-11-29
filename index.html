@@ -84,7 +84,7 @@
       left: -50%;
       width: 200%;
       height: 100%;
-      background-image: 
+      background-image:
         linear-gradient(to right, rgba(121, 40, 202, 0.15) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(121, 40, 202, 0.15) 1px, transparent 1px);
       background-size: 50px 50px;
@@ -140,8 +140,8 @@
         <span id="liveClock" class="bg-cyberCard px-2.5 py-1 rounded border border-cyberBorder text-neonGold font-semibold">
           00:00:00 PST
         </span>
-        <button 
-          onclick="toggleAudioSound()" 
+        <button
+          onclick="toggleAudioSound()"
           id="soundBtn"
           class="flex items-center gap-1.5 bg-cyberBorder hover:bg-cyberBorder/80 px-2.5 py-1 rounded text-slate-200 transition-colors cursor-pointer border border-slate-700"
         >
@@ -164,10 +164,10 @@
         <div class="flex flex-col items-center md:items-start gap-4 flex-shrink-0">
           <div class="relative">
             <div class="w-24 h-24 md:w-28 md:h-28 rounded-2xl p-1 bg-gradient-to-br from-neonCyan via-neonPurple to-neonPink shadow-lg relative overflow-hidden">
-              <img 
+              <img
                 id="userAvatar"
-                src="./profile.jpg" 
-                alt="Carrie Baclayon" 
+                src="./profile.jpg"
+                alt="Carrie Baclayon"
                 class="w-full h-full object-cover rounded-xl bg-cyberCard"
                 onerror="this.src='https://placehold.co/150x150/141622/00dfd8?text=CB'"
               >
@@ -237,8 +237,8 @@
 
       <nav class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
         <!-- Tab Button 1 -->
-        <button 
-          onclick="switchTab('experience')" 
+        <button
+          onclick="switchTab('experience')"
           id="btn-experience"
           class="tab-btn bg-cyberCard border-2 border-neonCyan glow-cyan p-4 rounded-xl flex flex-col items-center gap-2 text-center transition-all cursor-pointer group"
         >
@@ -248,8 +248,8 @@
         </button>
 
         <!-- Tab Button 2 -->
-        <button 
-          onclick="switchTab('systems')" 
+        <button
+          onclick="switchTab('systems')"
           id="btn-systems"
           class="tab-btn bg-cyberCard border-2 border-cyberBorder hover:border-neonPurple p-4 rounded-xl flex flex-col items-center gap-2 text-center transition-all cursor-pointer group"
         >
@@ -259,8 +259,8 @@
         </button>
 
         <!-- Tab Button 3 -->
-        <button 
-          onclick="switchTab('writing')" 
+        <button
+          onclick="switchTab('writing')"
           id="btn-writing"
           class="tab-btn bg-cyberCard border-2 border-cyberBorder hover:border-neonPink p-4 rounded-xl flex flex-col items-center gap-2 text-center transition-all cursor-pointer group"
         >
@@ -270,8 +270,8 @@
         </button>
 
         <!-- Tab Button 4 -->
-        <button 
-          onclick="switchTab('bookcovers')" 
+        <button
+          onclick="switchTab('bookcovers')"
           id="btn-bookcovers"
           class="tab-btn bg-cyberCard border-2 border-cyberBorder hover:border-neonPink p-4 rounded-xl flex flex-col items-center gap-2 text-center transition-all cursor-pointer group"
         >
@@ -281,8 +281,8 @@
         </button>
 
         <!-- Tab Button 5 -->
-        <button 
-          onclick="switchTab('connect')" 
+        <button
+          onclick="switchTab('connect')"
           id="btn-connect"
           class="tab-btn bg-cyberCard border-2 border-cyberBorder hover:border-neonGold p-4 rounded-xl flex flex-col items-center gap-2 text-center transition-all cursor-pointer group col-span-2 sm:col-span-1"
         >
@@ -441,7 +441,7 @@
           <!-- Substack Highlights Grid -->
           <div class="space-y-3">
             <span class="font-mono text-xs text-neonGold font-bold uppercase tracking-wider block">FEATURED ESSAYS</span>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
               <a href="https://hellokieri.substack.com/" target="_blank" class="group bg-cyberHeader/60 border border-cyberBorder hover:border-neonPink p-4 rounded-xl space-y-2.5 transition-all flex flex-col justify-between">
                 <div class="space-y-1.5">
@@ -493,7 +493,7 @@
           <!-- Canva Design Showcases -->
           <div class="space-y-3 pt-2">
             <span class="font-mono text-xs text-neonCyan font-bold uppercase tracking-wider block">CANVA BRAND DESIGN PROJECTS</span>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <!-- Design 1: Luna Haven Co. -->
               <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonCyan rounded-xl overflow-hidden p-4 flex gap-4 items-center transition-all group">
@@ -532,6 +532,44 @@
                   </div>
                 </div>
               </div>
+
+              <!-- Design 3: Celestial Creatives (Carousel Post) -->
+              <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonPurple rounded-xl overflow-hidden p-4 flex gap-4 items-center transition-all group">
+                <div class="w-20 h-20 min-w-[80px] min-h-[80px] rounded-lg overflow-hidden flex-shrink-0 border border-neonPurple/40 bg-cyberCard relative flex items-center justify-center">
+                  <img src="./carousel-celestialcreatives.png" alt="Celestial Creatives Carousel Post" class="w-full h-full object-cover group-hover:scale-105 transition-transform" onerror="this.src='https://placehold.co/150x150/141622/7928ca?text=Carousel';">
+                </div>
+                <div class="space-y-1 flex-grow">
+                  <h5 class="font-bold text-sm text-white group-hover:text-neonPurple transition-colors">
+                    Celestial Creatives — Carousel Post
+                  </h5>
+                  <p class="text-xs text-slate-400">Multi-slide social media carousel designed for cohesive storytelling and visual hierarchy.</p>
+                  <div class="flex items-center justify-between pt-2">
+                    <span class="text-[10px] font-mono text-purple-300 bg-neonPurple/20 px-2 py-0.5 rounded">Carousel Post</span>
+                    <a href="https://canva.link/carousel-post-celestial-creatives" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-purple-300 hover:underline font-bold flex items-center gap-1">
+                      CANVA PROJECT <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Design 4: Celestial Creatives (Static Posts) -->
+              <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonPink rounded-xl overflow-hidden p-4 flex gap-4 items-center transition-all group">
+                <div class="w-20 h-20 min-w-[80px] min-h-[80px] rounded-lg overflow-hidden flex-shrink-0 border border-neonPink/40 bg-cyberCard relative flex items-center justify-center">
+                  <img src="./staticposts-celestialcreatives.png" alt="Celestial Creatives Static Posts" class="w-full h-full object-cover group-hover:scale-105 transition-transform" onerror="this.src='https://placehold.co/150x150/141622/ff0080?text=Static';">
+                </div>
+                <div class="space-y-1 flex-grow">
+                  <h5 class="font-bold text-sm text-white group-hover:text-neonPink transition-colors">
+                    Celestial Creatives — Static Posts
+                  </h5>
+                  <p class="text-xs text-slate-400">Single-frame social graphics styled to match the Celestial Creatives visual identity.</p>
+                  <div class="flex items-center justify-between pt-2">
+                    <span class="text-[10px] font-mono text-pink-300 bg-neonPink/10 px-2 py-0.5 rounded">Static Posts</span>
+                    <a href="https://canva.link/static-posts-celestial-creatives" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-pink-300 hover:underline font-bold flex items-center gap-1">
+                      CANVA PROJECT <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -553,214 +591,110 @@
             <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonPink p-4 rounded-xl space-y-3 transition-all group flex flex-col justify-between">
               <div class="aspect-[2/3] rounded-lg overflow-hidden border border-cyberBorder bg-cyberCard shadow-lg relative flex items-center justify-center">
                 <img src="./secondchances&espresso.jpg" alt="Second Chances & Espresso" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/300x450/141622/ff0080?text=Second+Chances';">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
-                <span class="absolute bottom-3 left-3 font-pixel text-xs text-neonPink tracking-wider">ROMANCE</span>
               </div>
               <div class="space-y-1">
-                <span class="text-[10px] font-mono text-neonPink font-bold">CONTEMPORARY ROMANCE</span>
-                <h4 class="font-bold text-sm text-white">Second Chances & Espresso</h4>
-                <p class="text-xs text-slate-400">Warm illustrated rom-com palette with expressive brush-script lettering.</p>
+                <h4 class="font-bold text-sm text-white group-hover:text-neonPink transition-colors">Second Chances &amp; Espresso</h4>
+                <p class="text-xs text-slate-400">Warm contemporary romance cover concept.</p>
               </div>
             </div>
-
-            <!-- Cover 2: anatomyofaquietsummer -->
-            <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonPink p-4 rounded-xl space-y-3 transition-all group flex flex-col justify-between">
-              <div class="aspect-[2/3] rounded-lg overflow-hidden border border-cyberBorder bg-cyberCard shadow-lg relative flex items-center justify-center">
-                <img src="./anatomyofaquietsummer.jpg" alt="Anatomy of a Quiet Summer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/300x450/141622/ff0080?text=Quiet+Summer';">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
-                <span class="absolute bottom-3 left-3 font-pixel text-xs text-neonPink tracking-wider">LITERARY</span>
-              </div>
-              <div class="space-y-1">
-                <span class="text-[10px] font-mono text-neonPink font-bold">LITERARY FICTION</span>
-                <h4 class="font-bold text-sm text-white">Anatomy of a Quiet Summer</h4>
-                <p class="text-xs text-slate-400">Crimson risograph ink wash and delicate botanical paper layering.</p>
-              </div>
-            </div>
-
-            <!-- Cover 3: thingsweleftinmanila -->
-            <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonPink p-4 rounded-xl space-y-3 transition-all group flex flex-col justify-between">
-              <div class="aspect-[2/3] rounded-lg overflow-hidden border border-cyberBorder bg-cyberCard shadow-lg relative flex items-center justify-center">
-                <img src="./thingsweleftinmanila.jpg" alt="Things We Left in Manila" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/300x450/141622/ff0080?text=Things+We+Left+In+Manila';">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
-                <span class="absolute bottom-3 left-3 font-pixel text-xs text-neonPink tracking-wider">FICTION</span>
-              </div>
-              <div class="space-y-1">
-                <span class="text-[10px] font-mono text-neonPink font-bold">LITERARY FICTION</span>
-                <h4 class="font-bold text-sm text-white">Things We Left in Manila</h4>
-                <p class="text-xs text-slate-400">Minimalist monochrome torn-paper collage with vertical spine typography.</p>
-              </div>
-            </div>
-
-            <!-- Cover 4: thesaltwaterletters -->
-            <div class="bg-cyberHeader/60 border border-cyberBorder hover:border-neonPink p-4 rounded-xl space-y-3 transition-all group flex flex-col justify-between">
-              <div class="aspect-[2/3] rounded-lg overflow-hidden border border-cyberBorder bg-cyberCard shadow-lg relative flex items-center justify-center">
-                <img src="./thesaltwaterletters.jpg" alt="The Saltwater Letters" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/300x450/141622/ff0080?text=Saltwater+Letters';">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
-                <span class="absolute bottom-3 left-3 font-pixel text-xs text-neonPink tracking-wider">ROMANCE</span>
-              </div>
-              <div class="space-y-1">
-                <span class="text-[10px] font-mono text-neonPink font-bold">ROMANTIC LITERARY</span>
-                <h4 class="font-bold text-sm text-white">The Saltwater Letters</h4>
-                <p class="text-xs text-slate-400">Duotone dusty-rose portrait framed by terracotta cutouts and margin notes.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="bg-cyberHeader/80 border border-neonPink/40 p-4 rounded-xl flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-mono mt-4">
-            <div>
-              <span class="text-neonPink font-bold block mb-1">BOOK COVER COMMISSION INQUIRIES</span>
-              <p class="text-slate-300 font-sans">Open for freelance indie author commissions and custom typography wraparound jackets.</p>
-            </div>
-            <button onclick="switchTab('connect')" class="bg-neonPink text-black font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity whitespace-nowrap cursor-pointer">
-              REQUEST QUOTE
-            </button>
           </div>
         </div>
 
-        <!-- ================= TAB 5: CONNECT (WIRED TO FORMSPREE) ================= -->
+        <!-- ================= TAB 5: CONNECT ================= -->
         <div id="tab-connect" class="window-tab space-y-6">
           <div class="border-b border-cyberBorder pb-4">
-            <h3 class="font-pixel text-2xl text-neonGold font-bold">COMMUNICATION_LINK.EXE</h3>
-            <p class="text-xs font-mono text-slate-400">Initiate secure transmission for operations, virtual assistance, or book cover design inquiries.</p>
+            <h3 class="font-pixel text-2xl text-neonGold font-bold">CONNECT.EXE</h3>
+            <p class="text-xs font-mono text-slate-400">Reach out for operations leadership, executive VA support, writing, or design work.</p>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="space-y-4">
-              <div class="bg-cyberHeader/60 border border-cyberBorder p-4 rounded-xl space-y-3">
-                <span class="text-xs font-mono text-neonGold font-bold">DIRECT CHANNELS</span>
-                
-                <a href="mailto:carriecuibaclayon@gmail.com" class="flex items-center gap-3 p-3 rounded-lg bg-cyberCard border border-cyberBorder hover:border-neonGold transition-colors group">
-                  <i class="fa-solid fa-envelope text-neonGold text-lg"></i>
-                  <div>
-                    <span class="text-[10px] font-mono text-slate-400 block">EMAIL TRANSMISSION</span>
-                    <span class="text-xs text-slate-200 group-hover:text-neonGold font-mono">carriecuibaclayon@gmail.com</span>
-                  </div>
-                </a>
-
-                <a href="https://linkedin.com" target="_blank" class="flex items-center gap-3 p-3 rounded-lg bg-cyberCard border border-cyberBorder hover:border-neonCyan transition-colors group">
-                  <i class="fa-brands fa-linkedin text-neonCyan text-lg"></i>
-                  <div>
-                    <span class="text-[10px] font-mono text-slate-400 block">PROFESSIONAL NETWORK</span>
-                    <span class="text-xs text-slate-200 group-hover:text-neonCyan font-mono">Carrie Baclayon on LinkedIn</span>
-                  </div>
-                </a>
-
-                <a href="https://hellokieri.substack.com/" target="_blank" class="flex items-center gap-3 p-3 rounded-lg bg-cyberCard border border-cyberBorder hover:border-neonPink transition-colors group">
-                  <i class="fa-solid fa-pen-nib text-neonPink text-lg"></i>
-                  <div>
-                    <span class="text-[10px] font-mono text-slate-400 block">SUBSTACK PUBLICATION</span>
-                    <span class="text-xs text-slate-200 group-hover:text-neonPink font-mono">hellokieri.substack.com</span>
-                  </div>
-                </a>
-              </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
+            <div class="bg-cyberHeader/60 border border-cyberBorder p-4 rounded-xl space-y-2">
+              <span class="text-neonGold font-bold block">SUBSTACK NEWSLETTER</span>
+              <a href="https://hellokieri.substack.com/" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-neonPink underline break-all">
+                https://hellokieri.substack.com/
+              </a>
             </div>
-
-            <!-- FORMSPREE ACTION FORM -->
-            <form action="https://formspree.io/f/xbgogpzz" method="POST" class="bg-cyberHeader/60 border border-cyberBorder p-5 rounded-xl space-y-4">
-              <span class="text-xs font-mono text-neonGold font-bold block">DISPATCH MESSAGE</span>
-              
-              <div class="space-y-1">
-                <label class="text-[11px] font-mono text-slate-400 block">SENDER NAME / ORG</label>
-                <input type="text" name="sender_name" required class="w-full bg-cyberCard border border-cyberBorder rounded px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-neonGold" placeholder="e.g. Dr. Vance / Indie Author">
-              </div>
-
-              <div class="space-y-1">
-                <label class="text-[11px] font-mono text-slate-400 block">PROJECT TYPE</label>
-                <select name="project_type" class="w-full bg-cyberCard border border-cyberBorder rounded px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-neonGold">
-                  <option value="Book Cover Design">Book Cover Design (Romance / Literary)</option>
-                  <option value="Healthcare Operations">Healthcare Operations / Dental RCM</option>
-                  <option value="Executive Virtual Assistant">Executive Virtual Assistant / DM Setting</option>
-                  <option value="Canva Brand Identity">Canva Brand Identity Project</option>
-                </select>
-              </div>
-
-              <div class="space-y-1">
-                <label class="text-[11px] font-mono text-slate-400 block">MESSAGE BRIEF</label>
-                <textarea name="message" rows="3" required class="w-full bg-cyberCard border border-cyberBorder rounded px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-neonGold" placeholder="Outline project scope, timeline, or genre..."></textarea>
-              </div>
-
-              <button type="submit" class="w-full bg-neonGold text-black font-pixel font-bold py-2.5 rounded-lg hover:opacity-90 transition-opacity cursor-pointer">
-                SEND TRANSMISSION
-              </button>
-            </form>
+            <div class="bg-cyberHeader/60 border border-cyberBorder p-4 rounded-xl space-y-2">
+              <span class="text-neonCyan font-bold block">LOCATION &amp; TIMEZONE</span>
+              <p class="text-slate-300">Cebu City, Philippines (GMT+8)</p>
+            </div>
           </div>
         </div>
 
       </div>
     </section>
-
   </main>
 
   <!-- ================= FOOTER ================= -->
-  <footer class="bg-cyberHeader/90 border-t border-cyberBorder py-4 px-4 mt-8 text-center font-mono text-xs text-slate-500">
+  <footer class="border-t border-cyberBorder bg-cyberHeader/80 px-4 py-3 font-mono text-xs text-slate-400">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-      <span>© 2026 CARRIE BACLAYON. BUILT FOR PRECISION & CREATIVE DEPTH.</span>
-      <span class="text-neonCyan">SECURE_CONNECTION // 100% ONLINE</span>
+      <span>CARRIE BACLAYON // TERMINAL PORTFOLIO</span>
+      <span>BUILT WITH TAILWIND &amp; PIXELIFY SANS</span>
     </div>
   </footer>
 
-  <!-- ================= JAVASCRIPT LOGIC ================= -->
   <script>
-    function updateClock() {
-      const now = new Date();
-      const hours = String(now.getHours()).padStart(2, '0');
-      const minutes = String(now.getMinutes()).padStart(2, '0');
-      const seconds = String(now.getSeconds()).padStart(2, '0');
-      document.getElementById('liveClock').innerText = `${hours}:${minutes}:${seconds} PST`;
-    }
-    setInterval(updateClock, 1000);
-    updateClock();
+    let sfxEnabled = true;
 
-    function switchTab(tabId) {
-      document.querySelectorAll('.window-tab').forEach(tab => {
-        tab.classList.remove('window-active');
-        tab.classList.add('hidden');
-      });
+    function toggleAudioSound() {
+      sfxEnabled = !sfxEnabled;
+      const icon = document.getElementById('soundIcon');
+      const text = document.getElementById('soundText');
+      if (sfxEnabled) {
+        icon.className = 'fa-solid fa-volume-high text-neonCyan';
+        text.textContent = 'SFX: ON';
+      } else {
+        icon.className = 'fa-solid fa-volume-xmark text-slate-500';
+        text.textContent = 'SFX: OFF';
+      }
+    }
+
+    function switchTab(tabName) {
+      const tabs = document.querySelectorAll('.window-tab');
+      tabs.forEach(tab => tab.classList.remove('window-active'));
+
+      const selectedTab = document.getElementById('tab-' + tabName);
+      if (selectedTab) {
+        selectedTab.classList.add('window-active');
+      }
+
+      const titleMap = {
+        experience: 'module://work_experience.exe',
+        systems: 'module://systems_toolbelt.sys',
+        writing: 'module://writing_and_design.vault',
+        bookcovers: 'module://book_cover_studio.vault',
+        connect: 'module://connect.exe'
+      };
+      const windowTitle = document.getElementById('windowTitle');
+      if (windowTitle && titleMap[tabName]) {
+        windowTitle.textContent = titleMap[tabName];
+      }
 
       document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('border-neonCyan', 'border-neonPurple', 'border-neonPink', 'border-neonGold', 'glow-cyan', 'glow-purple', 'glow-pink', 'glow-gold');
+        btn.classList.remove('border-neonCyan', 'glow-cyan', 'border-neonPurple', 'border-neonPink', 'border-neonGold');
         btn.classList.add('border-cyberBorder');
       });
 
-      const targetTab = document.getElementById(`tab-${tabId}`);
-      if (targetTab) {
-        targetTab.classList.remove('hidden');
-        targetTab.classList.add('window-active');
-      }
-
-      const targetBtn = document.getElementById(`btn-${tabId}`);
-      if (targetBtn) {
-        targetBtn.classList.remove('border-cyberBorder');
-        if (tabId === 'experience') targetBtn.classList.add('border-neonCyan', 'glow-cyan');
-        if (tabId === 'systems') targetBtn.classList.add('border-neonPurple', 'glow-purple');
-        if (tabId === 'writing') targetBtn.classList.add('border-neonPink', 'glow-pink');
-        if (tabId === 'bookcovers') targetBtn.classList.add('border-neonPink', 'glow-pink');
-        if (tabId === 'connect') targetBtn.classList.add('border-neonGold', 'glow-gold');
-      }
-
-      const titles = {
-        'experience': 'module://work_experience.exe',
-        'systems': 'module://systems_toolbelt.sys',
-        'writing': 'module://writing_and_design.vault',
-        'bookcovers': 'module://book_cover_studio.vault',
-        'connect': 'module://communication_link.exe'
-      };
-      document.getElementById('windowTitle').innerText = titles[tabId] || 'module://terminal.exe';
-    }
-
-    let soundEnabled = true;
-    function toggleAudioSound() {
-      soundEnabled = !soundEnabled;
-      const icon = document.getElementById('soundIcon');
-      const text = document.getElementById('soundText');
-      if (soundEnabled) {
-        icon.className = 'fa-solid fa-volume-high text-neonCyan';
-        text.innerText = 'SFX: ON';
-      } else {
-        icon.className = 'fa-solid fa-volume-xmark text-slate-500';
-        text.innerText = 'SFX: OFF';
+      const activeBtn = document.getElementById('btn-' + tabName);
+      if (activeBtn) {
+        activeBtn.classList.remove('border-cyberBorder');
+        activeBtn.classList.add('border-neonCyan', 'glow-cyan');
       }
     }
+
+    function updateClock() {
+      const clockEl = document.getElementById('liveClock');
+      if (!clockEl) return;
+      const now = new Date();
+      const phTime = now.toLocaleTimeString('en-US', {
+        timeZone: 'Asia/Manila',
+        hour12: false
+      });
+      clockEl.textContent = phTime + ' PHT';
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
   </script>
 </body>
 </html>
